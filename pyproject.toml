@@ -1,0 +1,10 @@
+[project]
+name = "sync-security-groups"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "apscheduler>=3.11.3",
+    "boto3>=1.44.17",
+    "notch>=2026.0",
+    "requests>=2.34.2",
+]
